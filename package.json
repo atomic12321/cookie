@@ -3,7 +3,9 @@
   "module": "src/main.ts",
   "type": "module",
   "scripts": {
-    "start": "bun run src/main.ts"
+    "start": "bun run src/main.ts",
+    "build": "bun run src/main.ts",
+    "single": "bun run src/single-file.ts"
   },
   "dependencies": {
     "@types/bun": "latest",
